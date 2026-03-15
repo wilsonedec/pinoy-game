@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>🚀 Pinoy Runner Ultimate</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- SHAKE-PROOF CONTAINER -->
+    <div class="game-container">
+        <canvas id="gameCanvas" tabindex="0"></canvas>
+    </div>
+    
+    <!-- PERFECTLY ALIGNED UI -->
+    <div class="ui-overlay">
+        <div class="score-panel">
+            <div class="score-item">SCORE <span id="score">0</span></div>
+            <div class="score-item">BEST <span id="highScore">0</span></div>
+        </div>
+        <div class="speed-panel">SPEED <span id="speed">5</span></div>
+        <button id="optionsBtn" class="options-btn">⚙️</button>
+    </div>
+
+    <!-- SETTINGS PAUSE SCREEN -->
+    <div id="settingsScreen" class="screen">
+        <div class="settings-panel">
+            <h3>⚙️ SETTINGS (PAUSED)</h3>
+            <div class="option">
+                <label>Speed:</label>
+                <select id="speedOption">
+                    <option value="1">Normal (1x)</option>
+                    <option value="0.7">Slow (0.7x)</option>
+                    <option value="1.3">Fast (1.3x)</option>
+                </select>
+            </div>
+            <div class="option">
+                <label>Particles:</label>
+                <input type="checkbox" id="particlesToggle" checked>
+            </div>
+            <button id="resumeBtn" class="glow-btn">▶️ RESUME</button>
+        </div>
+    </div>
+
+    <!-- START SCREEN -->
+    <div id="startScreen" class="screen active">
+        <div class="logo">🏃‍♂️ PINOY RUNNER</div>
+        <p>Tap/SPACE = Jump | X/DOWN = Slide | ⚙️ = Pause</p>
+        <button id="startBtn" class="glow-btn">🚀 START GAME</button>
+    </div>
+
+    <!-- GAME OVER -->
+    <div id="gameOverScreen" class="screen">
+        <div class="game-over-title">💀 GAME OVER</div>
+        <div class="final-score">Final Score: <span id="finalScore">0</span></div>
+        <button id="restartBtn" class="glow-btn">🔄 PLAY AGAIN</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
